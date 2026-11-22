@@ -179,10 +179,10 @@
     <div class="cta">
       <a class="btn primary" href="#projects">View my work</a>
       <a class="btn" href="https://www.linkedin.com/in/zafarseepye" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.670H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.850 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
         LinkedIn</a>
       <a class="btn" href="https://github.com/ZafarSeepye" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.660.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg>
         GitHub</a>
       <a class="btn" href="mailto:zafarseepye@gmail.com">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
@@ -202,6 +202,23 @@
   <div class="wrap">
     <div class="label reveal">Projects</div>
     <h2 class="reveal">Things I've built</h2>
+
+    <article class="feature reveal" style="margin-bottom:16px">
+      <div class="shot"><img src="assets/jobfit.jpg" alt="JobFit AI result showing a fit score of 82 out of 100 with an APPLY verdict" loading="lazy"></div>
+      <div class="body">
+        <span class="tag">Live · Solo project</span>
+        <h3>JobFit AI</h3>
+        <p>Paste a job advert and a CV and get an honest verdict: a fit score, the requirements you meet with proof from the CV, the gaps and how to close them, and a tailored CV summary.</p>
+        <ul class="points">
+          <li>ASP.NET Core API calling the Claude API with structured JSON outputs</li>
+          <li>Rate limits, validation, prompt-injection defence and security headers</li>
+          <li>43 automated tests, GitHub Actions CI, hosted in Docker on Render</li>
+        </ul>
+        <div class="stack"><span>C#</span><span>ASP.NET Core</span><span>Claude API</span><span>Docker</span></div>
+        <a class="more" href="https://jobfitai-nbe4.onrender.com" target="_blank" rel="noopener">Try it live &rarr;</a>
+        <a class="more" href="https://github.com/ZafarSeepye/JobFitAI" target="_blank" rel="noopener" style="margin-left:18px">View code &rarr;</a>
+      </div>
+    </article>
 
     <article class="feature reveal">
       <div class="shot"><img src="assets/oneboard.jpg" alt="OneBoard verified traveller profile screen" loading="lazy"></div>
@@ -273,7 +290,7 @@
       <div class="skill reveal"><h4>Languages</h4><div class="chips"><span>C#</span><span>Python</span><span>Java</span><span>JavaScript</span><span>SQL</span><span>HTML</span><span>CSS</span></div></div>
       <div class="skill reveal"><h4>Web and desktop</h4><div class="chips"><span>ASP.NET Core</span><span>Entity Framework Core</span><span>.NET</span><span>Windows Forms</span></div></div>
       <div class="skill reveal"><h4>Data</h4><div class="chips"><span>SQL Server</span><span>SQLite</span><span>Database design</span><span>Normalisation</span><span>Power BI</span></div></div>
-      <div class="skill reveal"><h4>Quality, cloud and tools</h4><div class="chips"><span>Unit testing</span><span>TDD</span><span>Microsoft Azure</span><span>Azure DevOps</span><span>Git</span><span>Claude Code</span></div></div>
+      <div class="skill reveal"><h4>Quality, cloud and tools</h4><div class="chips"><span>Unit testing</span><span>TDD</span><span>Microsoft Azure</span><span>Azure DevOps</span><span>Docker</span><span>GitHub Actions</span><span>Git</span><span>Claude API</span><span>Claude Code</span></div></div>
     </div>
   </div>
 </section>
